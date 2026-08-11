@@ -1,3 +1,4 @@
+import time
 answer = input('Want to know how many books Ive read this summer? ')
 if answer.lower() == 'yes':
     books = {'The rain in Portugal':'-- Billy Collins', 'The trial':'-- Franz Kafka', 'F1 insider':'-- Ted Kravitz'}
@@ -8,5 +9,6 @@ books.update({'Wuthering heights':'-- Emily Bronte'})
 
 for key, value in books.items():
     print(key, value)
+    time.sleep(1)
 
 print('Ive read', len(books), 'books!!')
