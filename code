@@ -10,3 +10,10 @@ if answer.lower() == 'yes':
 
 else: 
     print('Thats fine... I guess')
+
+rating = input('Which was your favourite? ')
+if rating.lower() == 'the trial':
+    print('That is the highest rated book out of all of them!!')
+
+else:
+    print('That is not the highest rated book out of all of them!!')
